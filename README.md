@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 Yadukul Dairy — Node + Express + MongoDB Backend
 ===============================================
 
@@ -68,3 +69,6 @@ SAMPLE CREDENTIALS
 
 DEPLOYMENT SUGGESTION
 - Use Render or Railway for hosting backend. Set MONGO_URI and JWT_SECRET in environment variables.
+=======
+# yadukul-backend
+>>>>>>> cb20288592b76732da3d9ac55f15b86f12516325
